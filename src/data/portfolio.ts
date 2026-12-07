@@ -139,7 +139,7 @@ export const about = {
 				{
 					role: 'Bachelor of Science in Computer Science (BSCS)',
 					org: 'Virtual University of Pakistan',
-					period: '2022 - Present',
+					period: '2022 - 2026',
 					bullets: [],
 				},
 			],
